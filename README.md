@@ -152,8 +152,9 @@ BMT-EpiPred-code/
 Run the two BMT-EpiPred methods or ML method by running its `***_main.py`:
 For example, run the BMT-EpiPred with ECFP method:
 ~~~bash
-python -m methods.ECFP.ECFP_main
+python -m methods.ECFP.ECFP_main.py
 ~~~
+
 
 
 
